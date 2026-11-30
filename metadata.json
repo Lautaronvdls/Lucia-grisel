@@ -1,0 +1,6 @@
+{
+  "name": "Lucía Grisel Molina · Psicología Clínica",
+  "description": "Sitio web profesional de Lucía Grisel Molina, psicóloga clínica (UBA). Atención presencial en Chacras de Coria, Mendoza y terapia online para adolescentes y adultos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
